@@ -30,13 +30,16 @@ In a real scenario (besides what's stated here) I'd complement this with a sprin
 ```
 {
   userResponses: [
-    
+    formId: number
+    sectionId: number
+    questionId: number
+    value: string
   ],
   formState: {
-    currentPage: Int
-    isPageSubmitted: Bool,
-    isPageValid: Bool
-    isFormValid: Bool
+    currentPage: number
+    isPageSubmitted: boolean
+    isPageValid: boolean
+    isFormValid: boolean
   }
 }
 ```
