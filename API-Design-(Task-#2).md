@@ -27,7 +27,7 @@ Considering the previous analysis, and the relational nature of the origin of da
   - subtitle: string
   - questions: [Question]
 - Question
-  - ID!
+  - id: ID!
   - type: text|textarea|checkbox|radio|email|phone|number
   - apiName: string
   - label: string
