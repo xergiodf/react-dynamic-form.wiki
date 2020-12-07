@@ -36,7 +36,8 @@ In a real scenario (besides what's stated here) I'd complement this with a sprin
     value: string
   ],
   formState: {
-    currentPage: number
+    currentStep: number
+    steps: number
     isPageSubmitted: boolean
     isPageValid: boolean
     isFormValid: boolean
